@@ -101,5 +101,5 @@ EXERCISES:
 
   1. <code>,[--------.,]</code>
 
-  2. <code><[.[-]<]@</code>
+  2. <code><[.[-]<]@!dlroW ,olleH</code>
 </details>
