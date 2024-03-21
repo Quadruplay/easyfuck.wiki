@@ -78,11 +78,6 @@ Now let's introduce the `@` command. It is used to exit the program (*except in 
 ```
 
 ```
-COMMAND: 
-MEMORY    [072][101][108][108][111][044][032][087][111][114][108][100][033]
-POINTER     ^
-
-COMMAND: @
 MEMORY    [072][101][108][108][111][044][032][087][111][114][108][100][033]
 POINTER     ^
 ```
