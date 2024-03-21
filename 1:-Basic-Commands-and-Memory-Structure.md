@@ -100,4 +100,12 @@ Now with the ability to iterate over a string of any length, it would be nice to
 
 EXERCISES:
 1. Write a program that takes in a character and outputs a character whose value is 8 less than the inputted character, repeating the cycle of input, change, output infinitely. Input the following sequence to know if you were successful: `[}kkm{{`. NOTE: since your program is going to be running in an infinite loop, input ctrl+c to terminate the program by hand.
+<details> 
+  <summary>Solution:</summary>
+  <code>,[--------.,]</code>
+</details>
 2. Write a program with this initializer data: `@!dlroW ,olleH`. The program must output "Hello, World!". Afterwards, swap the initializer data to `@!dlroW ,eybdooG` and run it again **without changing the code**. The program must now output "Goodbye, World!"
+<details> 
+  <summary>Solution:</summary>
+  <code><[.[-]<]@</code>
+</details>
