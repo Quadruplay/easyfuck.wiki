@@ -104,7 +104,7 @@ EXERCISES:
 <details> 
   <summary>SOLUTIONS:</summary>
 
-  1. <code><[.[-]<]@</code>
+  1. <code>,[--------.,]</code>
 
-  2. <code>,[--------.,]</code>
+  2. <code><[.[-]<]@</code>
 </details>
