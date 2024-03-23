@@ -103,3 +103,5 @@ EXERCISES:
 
   2. <code><[.[-]<]@!dlroW ,olleH</code>
 </details>
+
+[Lesson 2](https://github.com/Quadruplay/easyfuck/wiki/2:-Storage-Cell-&-Basic-Arithmetic)
