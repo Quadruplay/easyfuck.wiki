@@ -55,3 +55,5 @@ EXERCISES:
 
   3. <code>"$>!>!-[>+<;]+\-[+$<%[>>[+;]<<;]>>[-;]<<<$>!>--]>'</code>
 </details>
+
+[Lesson 1 <](https://github.com/Quadruplay/easyfuck/wiki/1:-Basic-Commands-and-Memory-Structure)
