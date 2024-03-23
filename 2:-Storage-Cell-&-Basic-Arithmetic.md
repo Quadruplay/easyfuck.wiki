@@ -2,21 +2,21 @@ In this lesson Arithmetic will be explained, but first the **storage cell** need
 
 |Command|Function|
 |-|-|
-| `$` | copies the value of the cell at the pointer and inputs it into the storage cell. |
-| `!` | copies the value from the storage cell and inputs it into the cell at the pointer. |
-| `S` | swaps the values of the storage cell and the cell at the pointer.|
+| `$` | Copies the value of the cell at the pointer and inputs it into the storage cell. |
+| `!` | Copies the value from the storage cell and inputs it into the cell at the pointer. |
+| `S` | Swaps the values of the storage cell and the cell at the pointer.|
 
 Now onto arithmetic. A plethora of commands can be used for arithmetic operations, the commands being: `=`, `_`, `*`, `/`, `\`, `%`, and `:`.
 
 |Command|Function|
 |-|-|
-|`=` |adds the value of the storage cell to the cell at the pointer.
-|`_` |subtracts the value of the storage cell from the cell at the pointer
-|`*` |multiplies the cell at the pointer with the storage cell.
-|`/` |divides the cell at the pointer by the storage cell.
-|`\` |takes the square root of the cell at the pointer.
-|`%` |returns the remainder of dividing the cell at the pointer by the storage cell.
-|`:` |returns the maximum value of the storage cell and the cell at the pointer.
+|`=` |Adds the value of the storage cell to the cell at the pointer.
+|`_` |Subtracts the value of the storage cell from the cell at the pointer
+|`*` |Multiplies the cell at the pointer with the storage cell.
+|`/` |Divides the cell at the pointer by the storage cell.
+|`\` |Takes the square root of the cell at the pointer.
+|`%` |Returns the remainder of dividing the cell at the pointer by the storage cell.
+|`:` |Returns the maximum value of the storage cell and the cell at the pointer.
 
 The output of all arithmetic operations is returned into the cell at the pointer. Division by 0 simply sets the cell to 0.
 
@@ -24,29 +24,29 @@ All is fine and dandy until input and output are considered. While it is possibl
 
 |Command|Function|
 |-|-|
-|`"` |takes in a number in the range 0-255 from the user and sets the cell at the pointer to it.
-|`'` |outputs the value of the cell at the pointer as an unsigned integer.
+|`"` |Takes in a number in the range 0-255 from the user and sets the cell at the pointer to it.
+|`'` |Outputs the value of the cell at the pointer as an unsigned integer.
 
 And finally for easy access to large numbers the following commands are introduced: `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `A`, `B`, `C`, `D`, `E`, and `F`. Every one of them sets the cell at the pointer to the corresponding hex value multiplied by 16.
 
 |Command|Function|
 |-|-|
-|`0`|sets the cell at the pointer to 0.|
-|`1`|sets the cell at the pointer to 16.|
-|`2`|sets the cell at the pointer to 32.|
-|`3`|sets the cell at the pointer to 48.|
-|`4`|sets the cell at the pointer to 64.|
-|`5`|sets the cell at the pointer to 80.|
-|`6`|sets the cell at the pointer to 96.|
-|`7`|sets the cell at the pointer to 112.|
-|`8`|sets the cell at the pointer to 128.|
-|`9`|sets the cell at the pointer to 144.|
-|`A`|sets the cell at the pointer to 160.|
-|`B`|sets the cell at the pointer to 176.|
-|`C`|sets the cell at the pointer to 192.|
-|`D`|sets the cell at the pointer to 208.|
-|`E`|sets the cell at the pointer to 224.|
-|`F`|sets the cell at the pointer to 240.|
+|`0`|Sets the cell at the pointer to 0.|
+|`1`|Sets the cell at the pointer to 16.|
+|`2`|Sets the cell at the pointer to 32.|
+|`3`|Sets the cell at the pointer to 48.|
+|`4`|Sets the cell at the pointer to 64.|
+|`5`|Sets the cell at the pointer to 80.|
+|`6`|Sets the cell at the pointer to 96.|
+|`7`|Sets the cell at the pointer to 112.|
+|`8`|Sets the cell at the pointer to 128.|
+|`9`|Sets the cell at the pointer to 144.|
+|`A`|Sets the cell at the pointer to 160.|
+|`B`|Sets the cell at the pointer to 176.|
+|`C`|Sets the cell at the pointer to 192.|
+|`D`|Sets the cell at the pointer to 208.|
+|`E`|Sets the cell at the pointer to 224.|
+|`F`|Sets the cell at the pointer to 240.|
 
 Bonus command: `;` lets you skip code execution past the nearest `]` to the right, effectively breaking out of a while loop. This lets you do simple if statements whose condition is the truthiness of the cell at the pointer like so:
 ```
