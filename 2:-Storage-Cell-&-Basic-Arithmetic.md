@@ -1,4 +1,4 @@
-In this lesson Arithmetic will be explained, but first the **storage cell** needs to be addressed. The storage cell is a cell separate from the array that can hold any 8 bit value. 3 commands exist that let you interact with the storage cell: `$`, `!`, and `S`. 
+In this lesson arithmetic will be explained, but first the **storage cell** needs to be addressed. The storage cell is a cell separate from the array that can hold any 8 bit value. 3 commands exist that let you interact with the storage cell: `$`, `!`, and `S`. 
 
 |Command|Function|
 |-|-|
