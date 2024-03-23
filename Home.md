@@ -1,3 +1,6 @@
-### Welcome to the Easyfuck wiki!
+**The course:**
+* [1: Basic Commands and Memory Structure](https://github.com/Quadruplay/easyfuck/wiki/1:-Basic-Commands-and-Memory-Structure)
 
-The main purpose of it is to serve as a course for the aforementioned esolang.
+* [2: Storage Cell & Basic Arithmetic](https://github.com/Quadruplay/easyfuck/wiki/2:-Storage-Cell-&-Basic-Arithmetic)
+
+* [3: Conditionals, functions, and advanced pointer movement](https://github.com/Quadruplay/easyfuck/wiki/3:-Conditionals,-functions,-and-advanced-pointer-movement)
