@@ -3,12 +3,12 @@ In easyfuck there exists an overflow flag. Its value can be either true of false
 |Command|Circumstance|
 |-|-|
 |`<`|the pointer was looped around.|
-|`>`|a new cell was created|
-|`+`|the value of the cell at the pointer went over 255|
-|`-`|the value of the cell at the pointer went under 0|
-|`=`|the value of the cell at the pointer went over 255|
-|`_`|the value of the cell at the pointer went under 0|
-|`*`|the value of the cell at the pointer went over 255|
+|`>`|a new cell was created.|
+|`+`|the value of the cell at the pointer went over 255.|
+|`-`|the value of the cell at the pointer went under 0.|
+|`=`|the value of the cell at the pointer went over 255.|
+|`_`|the value of the cell at the pointer went under 0.|
+|`*`|the value of the cell at the pointer went over 255.|
 
 The overflow flag interacts with a special command: `` ` ``. It skips the next command unless the overflow flag is set to true. This is useful for making conditional statements or when you need to enter a loop despite the cell being zero. For example you could use it to print all odd numbers without worrying about the cell at the pointer never reaching 0 (since 255+2=1 when considering 8 bit bound integers).
 ```
@@ -38,9 +38,9 @@ Lambdas(and functions) just like loops can be escaped using the `;` command, but
 
 |Command|Function|
 |-|-|
-|`X`|Terminates the program|
-|`@`|Breaks out of a function/lambda, if not in one, acts like `X`|
-|`;`|Breaks out of a loop, if not in one, acts like `@`|
+|`X`|Terminates the program.|
+|`@`|Breaks out of a function/lambda, if not in one, acts like `X`. Every character after the last `@` will not be executed and will instead initialize the memory array.|
+|`;`|Breaks out of a loop, if not in one, acts like `@`.|
 
 Now onto the last 3 commands of this lesson. 2 of them can set the overflow flag, so keep that in mind.
 
