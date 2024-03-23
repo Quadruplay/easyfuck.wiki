@@ -39,8 +39,8 @@ Lambdas(and functions) just like loops can be escaped using the `;` command, but
 |Command|Function|
 |-|-|
 |`X`|Terminates the program|
-|`@`|Breaks out of a function/lambda, if impossible, acts like `X`|
-|`;`|Breaks out of a loop, if impossible, acts like `@`|
+|`@`|Breaks out of a function/lambda, if not in one, acts like `X`|
+|`;`|Breaks out of a loop, if not in one, acts like `@`|
 
 Now onto the last 3 commands of this lesson. 2 of them can set the overflow flag, so keep that in mind.
 
