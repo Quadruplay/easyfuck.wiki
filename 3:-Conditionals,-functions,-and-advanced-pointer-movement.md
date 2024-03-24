@@ -77,4 +77,4 @@ r(J[U])     #here's a simplified version of the one above that only works if eve
 ```
 </details>
 
-[Lesson 2 <](https://github.com/Quadruplay/easyfuck/wiki/2:-Storage-Cell-&-Basic-Arithmetic)
+[Lesson 2 <](https://github.com/Quadruplay/easyfuck/wiki/2:-Storage-Cell-&-Basic-Arithmetic) [> Lesson 4](https://github.com/Quadruplay/easyfuck/wiki/4:-Advanced-Arithmetic,-Bi%E2%80%90Cells-and-Bitwise-Operations)
