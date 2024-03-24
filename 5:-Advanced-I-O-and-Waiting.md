@@ -103,6 +103,7 @@ Now only three commands remain, the most powerful output commands known to man, 
 
 <details>
 <summary>The table below provides more details:</summary>
+
 |Bit(s)|Function|
 |-|-|
 |`128`|Blinking: 1=ON, 0=OFF|
@@ -118,6 +119,7 @@ Now only three commands remain, the most powerful output commands known to man, 
 
 <details>
 <summary>The table below provides more details:</summary>
+
 |Bit(s)|Function|
 |-|-|
 |`128`, `64`|Wave: 11=triangle, 10=sawtooth, 01=square, 00=sine|
