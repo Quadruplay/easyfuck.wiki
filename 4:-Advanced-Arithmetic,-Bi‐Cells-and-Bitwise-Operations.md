@@ -26,7 +26,7 @@ Now with bi-cell stuff out of the way, lets delve into bitwise operations:
 |`}`|Performs a right logical shift on the cell at the pointer.|The lost bit is a 1.|
 |`{`|Performs a left logical shift on the cell at the pointer.|The lost bit is a 1.|
 |`~`|Performs a bitwise NOT on the cell at the pointer.|-|
-|`|`|Performs a bitwise OR between the cell at the pointer and the storage cell.|-|
+|<code>&#124;</code>|Performs a bitwise OR between the cell at the pointer and the storage cell.|-|
 |`&`|Performs a bitwise AND between the cell at the pointer and the storage cell.|-|
 |`^`|Performs a bitwise XOR between the cell at the pointer and the storage cell.|-|
 |`Y`|Reverses the order of bits of the cell at the pointer.|-|
