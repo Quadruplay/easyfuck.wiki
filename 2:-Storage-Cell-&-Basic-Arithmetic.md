@@ -58,14 +58,17 @@ Bonus command: `;` lets you skip code execution past the nearest `]` to the righ
 EXERCISES:
 
 1. Create a program that returns the ascii code of the inputted character.
-2. Create a program that takes in 2 integers a and b and returns the following: [a/b][SPACE][a%b]. The ascii code for a space is 32. Test cases: 
+2. Create a truth machine. A truth machine is a program that takes in a number and: on a 0 it prints it back and halts; on anything else it prints 1s forever.
+3. Create a program that takes in 2 integers a and b and returns the following: [a/b][SPACE][a%b]. The ascii code for a space is 32. Test cases: 
   * 100 3 should return 33 1
   * 49 5 should return 9 4
-3. Create a program that determines if the given number is prime. It should return 1 if it is and 0 if it isn't.
+4. Create a program that determines if the given number is prime. It should return 1 if it is and 0 if it isn't.
 <details> 
   <summary>SOLUTIONS:</summary>
 
   1. <code>,'</code>
+
+  2. <code>"$/[']'</code>
 
   2. <code>"$>!>"$<%</'2.>'</code>
 
