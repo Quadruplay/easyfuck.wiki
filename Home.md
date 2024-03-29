@@ -1,4 +1,6 @@
 **The course:**
+* [0: Using RUNME.bat](https://github.com/Quadruplay/easyfuck/wiki/0:-Using-RUNME.bat)
+
 * [1: Basic Commands and Memory Structure](https://github.com/Quadruplay/easyfuck/wiki/1:-Basic-Commands-and-Memory-Structure)
 
 * [2: Storage Cell & Basic Arithmetic](https://github.com/Quadruplay/easyfuck/wiki/2:-Storage-Cell-&-Basic-Arithmetic)
