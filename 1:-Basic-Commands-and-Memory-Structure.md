@@ -90,7 +90,7 @@ The program above will move the pointer to the right until it produces a new cel
 
 Now with the ability to iterate over a string of any length, it would be nice to output it, which is where the next 2 commands come in: `,` and `.`. The `,` command takes in a single character from the user and stores its Unicode value modulo 256 in the cell at the pointer, while the `.` command outputs a Unicode value based on the value stored in the cell at the pointer. This lets us finally print "Hello, World!"
 
-```[>.]@Hello, World!```
+```[.>]@Hello, World!```
 
 
 EXERCISES:
