@@ -18,8 +18,7 @@ Now onto arithmetic. A plethora of commands can be used for arithmetic operation
 |`%` |Returns the remainder of dividing the cell at the pointer by the storage cell.
 |`:` |Returns the maximum value of the storage cell and the cell at the pointer.
 
-The output of all arithmetic operations is returned into the cell at the pointer. Division by 0 simply sets the cell to 0.
-
+The output of all arithmetic operations is returned into the cell at the pointer. Division by 0 acts like division by 256, so in other words it simply sets the cell to 0.
 All is fine and dandy until input and output are considered. While it is possible to calculate the actual value when the user inputs a `5`, it is not desirable to have to convert ascii codes into their corresponding numbers especially when a 2 or 3 digit number is required. For this reason 2 new I/O commands have been introduced: `"` and `'`. 
 
 |Command|Function|
