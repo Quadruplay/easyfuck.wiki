@@ -8,7 +8,7 @@ A bi-cell is made up of 2 cells and it represents a 16 bit bounded unsigned inte
 |`N`|Divides the bi-cell at the pointer by the storage cell|-|
 |`V`|Takes the square root of the bi-cell at the pointer.|-|
 
-Analogically to normal arithmetic operations, the output is put into the bi-cell at the pointer.
+Analogically to normal arithmetic operations, the output is put into the bi-cell at the pointer. Division by 0 just like when dividing normal cells acts like division by 256.
 
 You might be wondering about bi-cell equivalents of `+`, `-`, `=`, and `_`. Fear not because they can be easily implemented with what we've learned in the previous lesson.
 
